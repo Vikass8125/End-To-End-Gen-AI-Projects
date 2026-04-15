@@ -1,0 +1,162 @@
+================================================================================
+         ACORD 2 (2016/10) — AUTOMOBILE LOSS NOTICE
+================================================================================
+
+REPORT DATE: 03/13/2025
+
+--------------------------------------------------------------------------------
+AGENCY INFORMATION
+--------------------------------------------------------------------------------
+Agency Name          : SecureAuto Brokers LLC
+Agency Code          : SAB-4421
+Subcode              : 001
+Agency Customer ID   : CUST-88421
+Contact Name         : Patricia Owens
+Contact Phone        : (512) 845-2200 [BUS]
+Contact Email        : p.owens@secureautobrokers.com
+
+--------------------------------------------------------------------------------
+CARRIER INFORMATION
+--------------------------------------------------------------------------------
+Carrier Name         : SafeDrive Insurance Co.
+NAIC Code            : 34015
+Policy Number        : POL-2024-88421
+Line of Business     : Auto - Collision
+Insured Location Code: TX-001
+
+--------------------------------------------------------------------------------
+INSURED INFORMATION
+--------------------------------------------------------------------------------
+Name of Insured      : James R. Mitchell
+Mailing Address      : 88 Pinewood Drive, Austin, TX 78745
+Date of Birth        : 07/14/1985
+Marital Status       : Married
+Primary Phone        : (512) 334-9801 [CELL]
+Secondary Phone      : (512) 200-4411 [HOME]
+Primary Email        : james.mitchell@gmail.com
+Secondary Email      : jmitchell_work@corporateemail.com
+
+--------------------------------------------------------------------------------
+CONTACT INFORMATION
+--------------------------------------------------------------------------------
+Contact Name         : James R. Mitchell (Same as Insured)
+Contact Phone        : (512) 334-9801 [CELL]
+When to Contact      : Weekdays 9AM–6PM CST
+
+--------------------------------------------------------------------------------
+LOSS INFORMATION
+--------------------------------------------------------------------------------
+Date of Loss         : 03/12/2025
+Time of Loss         : 2:30 PM
+Location Street      : 450 Oak Street
+City, State, ZIP     : Austin, TX 78701
+Country              : USA
+Police/Fire Dept
+  Contacted?         : No
+Report Number        : N/A
+
+Description of Accident:
+  Insured vehicle was stationary at a red light on Oak Street when it was
+  rear-ended by a following vehicle. Impact was at low speed (estimated 10–15
+  mph). Damage is confined to the rear bumper and trunk lid. No airbag
+  deployment occurred. No injuries were reported by any party at the scene.
+  The at-fault driver exchanged insurance information and admitted fault.
+
+--------------------------------------------------------------------------------
+INSURED VEHICLE
+--------------------------------------------------------------------------------
+Veh #                : 1
+Year                 : 2021
+Make                 : Toyota
+Model                : Camry
+Body Type            : Sedan
+V.I.N.               : 4T1BF1FK5CU123456
+Plate Number         : TX-4829K
+State                : TX
+Purpose of Use       : Personal
+Used With Permission : Yes
+
+Owner's Name         : James R. Mitchell (Same as Insured)
+Driver's Name        : James R. Mitchell (Same as Owner)
+Driver's License #   : TX-DL-5521983
+Date of Birth        : 07/14/1985
+Relation to Insured  : Self
+
+Child Seat Installed : No
+Child Seat In Use    : N/A
+Child Seat Damaged   : N/A
+
+--------------------------------------------------------------------------------
+DAMAGE INFORMATION
+--------------------------------------------------------------------------------
+Describe Damage      : Rear bumper cracked and dented. Trunk lid misaligned.
+                       Tail light housing cracked on driver side. No frame
+                       damage detected on initial inspection.
+Estimate Amount      : $4,200
+Where Can Vehicle
+  Be Seen?           : Mitchell Residence — 88 Pinewood Drive, Austin TX 78745
+When Can Vehicle
+  Be Seen?           : Weekdays after 5PM or weekends anytime
+
+Other Insurance
+  on Vehicle         : None
+Other Carrier        : N/A
+Other Policy Number  : N/A
+
+--------------------------------------------------------------------------------
+OTHER VEHICLE / PROPERTY DAMAGED
+--------------------------------------------------------------------------------
+Veh # 2
+Year                 : 2018
+Make                 : Honda
+Model                : Accord
+Body Type            : Sedan
+V.I.N.               : 1HGCV1F34JA045321
+Plate Number         : TX-3310B
+State                : TX
+
+Owner's Name         : Robert T. Carson
+Owner's Address      : 210 Maple Ave, Round Rock, TX 78664
+Owner's Phone        : (512) 776-4422 [CELL]
+Driver's Name        : Robert T. Carson (Same as Owner)
+Driver's License #   : TX-DL-4409821
+Other Veh Insurance  : Yes
+Other Carrier Name   : LibertyShield Auto
+Other Policy Number  : LSA-2023-44109
+
+Damage to Other Veh  : Front bumper scuffed. Minor hood dent.
+Estimate Amount      : $1,800
+
+--------------------------------------------------------------------------------
+INJURED PARTIES
+--------------------------------------------------------------------------------
+Injuries Reported    : None
+
+--------------------------------------------------------------------------------
+WITNESSES / PASSENGERS
+--------------------------------------------------------------------------------
+Witness 1            : Linda K. Park
+Witness Address      : 448 Oak Street, Austin, TX 78701
+Witness Phone        : (512) 901-3355
+
+--------------------------------------------------------------------------------
+ATTACHMENTS
+--------------------------------------------------------------------------------
+Attachments Included : Yes
+  - 6 photographs of rear vehicle damage
+  - 2 photographs of other vehicle front damage
+  - Copy of other driver's insurance card
+  - Signed statement from Robert T. Carson accepting fault
+
+--------------------------------------------------------------------------------
+INITIAL ESTIMATE / REMARKS
+--------------------------------------------------------------------------------
+Initial Estimate     : $4,200
+Remarks              : Clean, straightforward rear-end collision. All parties
+                       cooperative. No injuries. Recommend fast-track processing.
+
+================================================================================
+EXPECTED ROUTE: Fast-track
+REASON: All mandatory fields present. Estimated damage $4,200 < $25,000.
+        No fraud indicators. No injury claim.
+================================================================================

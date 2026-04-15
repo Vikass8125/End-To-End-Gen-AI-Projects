@@ -1,0 +1,10 @@
+ipykernel
+langgraph
+langchain
+langchain-google-genai
+langchain-core
+pydantic
+pypdf
+python-dotenv
+pandas
+tabulate

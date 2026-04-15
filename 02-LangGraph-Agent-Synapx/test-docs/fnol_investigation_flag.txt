@@ -1,0 +1,154 @@
+================================================================================
+         ACORD 2 (2016/10) — AUTOMOBILE LOSS NOTICE
+================================================================================
+
+REPORT DATE: 03/01/2025
+
+--------------------------------------------------------------------------------
+AGENCY INFORMATION
+--------------------------------------------------------------------------------
+Agency Name          : PremierGuard Brokerage Inc.
+Agency Code          : PGB-3301
+Subcode              : 007
+Agency Customer ID   : CUST-77902
+Contact Name         : Angela R. Torres
+Contact Phone        : (305) 612-7700 [BUS]
+Contact Email        : a.torres@premierguardbrokerage.com
+
+--------------------------------------------------------------------------------
+CARRIER INFORMATION
+--------------------------------------------------------------------------------
+Carrier Name         : PremierGuard Insurance
+NAIC Code            : 41050
+Policy Number        : POL-2024-77902
+Line of Business     : Auto - Theft
+Insured Location Code: FL-002
+
+--------------------------------------------------------------------------------
+INSURED INFORMATION
+--------------------------------------------------------------------------------
+Name of Insured      : Derek A. Holloway
+Mailing Address      : 77 Bayview Terrace, Miami, FL 33139
+Date of Birth        : 04/30/1979
+Marital Status       : Divorced
+Primary Phone        : (305) 449-8821 [CELL]
+Secondary Phone      : (305) 210-6600 [HOME]
+Primary Email        : derek.holloway79@outlook.com
+Secondary Email      : NOT PROVIDED
+
+--------------------------------------------------------------------------------
+CONTACT INFORMATION
+--------------------------------------------------------------------------------
+Contact Name         : Derek A. Holloway (Same as Insured)
+Contact Phone        : (305) 449-8821 [CELL]
+When to Contact      : Evenings after 6PM
+
+--------------------------------------------------------------------------------
+LOSS INFORMATION
+--------------------------------------------------------------------------------
+Date of Loss         : 02/28/2025
+Time of Loss         : 11:15 PM
+Location Street      : 12 Harbor Blvd
+City, State, ZIP     : Miami, FL 33101
+Country              : USA
+Police/Fire Dept
+  Contacted?         : Yes
+Report Number        : MIA-2025-04421
+
+Description of Accident:
+  Claimant states that his vehicle was stolen from the parking area outside
+  12 Harbor Blvd late at night. However, witness accounts collected by the
+  responding officer are inconsistent with the timeline provided by the
+  claimant. A neighbor residing at 14 Harbor Blvd reported seeing the vehicle
+  parked in its usual spot the following morning at approximately 7:30 AM,
+  which directly contradicts the reported theft time of 11:15 PM. Additionally,
+  surveillance footage from a nearby ATM shows a figure resembling the claimant
+  near the vehicle at 12:05 AM — after the claimed theft window. The responding
+  officer's notes indicate the incident appears staged based on the physical
+  evidence at the scene, including the absence of forced entry marks and intact
+  door locks. The claimant has filed two prior theft claims in the past 36
+  months. This claim warrants further investigation before any settlement is
+  authorized.
+
+--------------------------------------------------------------------------------
+INSURED VEHICLE
+--------------------------------------------------------------------------------
+Veh #                : 1
+Year                 : 2022
+Make                 : BMW
+Model                : 5 Series (530i)
+Body Type            : Sedan
+V.I.N.               : WBA53BH08NCJ12345
+Plate Number         : FL-7741M
+State                : FL
+Purpose of Use       : Personal
+Used With Permission : Yes
+
+Owner's Name         : Derek A. Holloway (Same as Insured)
+Driver's Name        : Derek A. Holloway (Same as Owner)
+Driver's License #   : FL-DL-9983210
+Date of Birth        : 04/30/1979
+Relation to Insured  : Self
+
+Child Seat Installed : No
+Child Seat In Use    : N/A
+Child Seat Damaged   : N/A
+
+--------------------------------------------------------------------------------
+DAMAGE INFORMATION
+--------------------------------------------------------------------------------
+Describe Damage      : Vehicle reported as total loss due to theft.
+                       No physical damage assessment possible as vehicle
+                       was not recovered at time of filing.
+Estimate Amount      : $38,000
+Where Can Vehicle
+  Be Seen?           : Vehicle not recovered — location unknown
+When Can Vehicle
+  Be Seen?           : N/A
+
+Other Insurance
+  on Vehicle         : No
+Other Carrier        : N/A
+Other Policy Number  : N/A
+
+--------------------------------------------------------------------------------
+OTHER VEHICLE / PROPERTY DAMAGED
+--------------------------------------------------------------------------------
+No other vehicles or property involved.
+
+--------------------------------------------------------------------------------
+INJURED PARTIES
+--------------------------------------------------------------------------------
+Injuries Reported    : None
+
+--------------------------------------------------------------------------------
+WITNESSES / PASSENGERS
+--------------------------------------------------------------------------------
+Witness 1            : Carol M. Whitfield (Neighbor)
+Witness Address      : 14 Harbor Blvd, Miami, FL 33101
+Witness Phone        : (305) 552-4411
+Statement            : Saw vehicle parked at usual spot at 7:30 AM on 03/01
+
+--------------------------------------------------------------------------------
+ATTACHMENTS
+--------------------------------------------------------------------------------
+Attachments Included : Yes
+  - Miami PD Incident Report MIA-2025-04421
+  - ATM surveillance still image (timestamp 12:05 AM, 03/01/2025)
+  - Neighbor written statement (Carol M. Whitfield)
+  - Prior claim history report (2 prior theft claims, 2022 and 2023)
+
+--------------------------------------------------------------------------------
+INITIAL ESTIMATE / REMARKS
+--------------------------------------------------------------------------------
+Initial Estimate     : $38,000
+Remarks              : Multiple red flags present. Witness testimony is
+                       inconsistent with claimant's account. Physical evidence
+                       suggests the incident may be staged. Recommend immediate
+                       referral to Special Investigations Unit (SIU).
+
+================================================================================
+EXPECTED ROUTE: Investigation Flag
+REASON: Description contains trigger keywords — 'inconsistent', 'staged'.
+        Estimated damage $38,000 > $25,000. Prior claim history adds risk.
+================================================================================

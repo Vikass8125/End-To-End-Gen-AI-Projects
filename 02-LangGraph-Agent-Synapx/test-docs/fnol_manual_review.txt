@@ -1,0 +1,145 @@
+================================================================================
+         ACORD 2 (2016/10) — AUTOMOBILE LOSS NOTICE
+================================================================================
+
+REPORT DATE: 03/16/2025
+
+--------------------------------------------------------------------------------
+AGENCY INFORMATION
+--------------------------------------------------------------------------------
+Agency Name          : BlueStar Brokerage Services
+Agency Code          : BBS-7712
+Subcode              : 003
+Agency Customer ID   : CUST-55310
+Contact Name         : Howard L. Finch
+Contact Phone        : (213) 504-8800 [BUS]
+Contact Email        : h.finch@bluestarbrokerage.com
+
+--------------------------------------------------------------------------------
+CARRIER INFORMATION
+--------------------------------------------------------------------------------
+Carrier Name         : BlueStar Mutual
+NAIC Code            : 20912
+Policy Number        : POL-2024-55310
+Line of Business     : Auto - Comprehensive
+Insured Location Code: CA-004
+
+--------------------------------------------------------------------------------
+INSURED INFORMATION
+--------------------------------------------------------------------------------
+Name of Insured      : Sandra Lee Kim
+Mailing Address      : 3301 Wilshire Blvd, Apt 12B, Los Angeles, CA 90010
+Date of Birth        : 11/02/1990
+Marital Status       : Single
+Primary Phone        : (213) 887-4400 [CELL]
+Secondary Phone      : NOT PROVIDED
+Primary Email        : sandra.kim90@gmail.com
+Secondary Email      : NOT PROVIDED
+
+--------------------------------------------------------------------------------
+CONTACT INFORMATION
+--------------------------------------------------------------------------------
+Contact Name         : Sandra Lee Kim (Same as Insured)
+Contact Phone        : (213) 887-4400 [CELL]
+When to Contact      : Anytime after 10AM
+
+--------------------------------------------------------------------------------
+LOSS INFORMATION
+--------------------------------------------------------------------------------
+Date of Loss         : 03/15/2025
+Time of Loss         : NOT PROVIDED
+Location Street      : NOT PROVIDED
+City, State, ZIP     : NOT PROVIDED
+Country              : USA
+Police/Fire Dept
+  Contacted?         : Yes
+Report Number        : NOT PROVIDED
+
+Description of Accident:
+  Insured states the vehicle skidded off the road during heavy rainfall.
+  Front-end sustained significant damage after hitting a guardrail.
+  Insured was alone in the vehicle. No other vehicles involved.
+  Insured called a tow truck and had the vehicle taken to a nearby garage.
+  Exact location of incident not provided at time of filing.
+
+--------------------------------------------------------------------------------
+INSURED VEHICLE
+--------------------------------------------------------------------------------
+Veh #                : 1
+Year                 : 2019
+Make                 : Honda
+Model                : Civic
+Body Type            : Sedan
+V.I.N.               : NOT PROVIDED
+Plate Number         : CA-9921Z
+State                : CA
+Purpose of Use       : Personal
+Used With Permission : Yes
+
+Owner's Name         : Sandra Lee Kim (Same as Insured)
+Driver's Name        : Sandra Lee Kim (Same as Owner)
+Driver's License #   : CA-DL-7723419
+Date of Birth        : 11/02/1990
+Relation to Insured  : Self
+
+Child Seat Installed : No
+Child Seat In Use    : N/A
+Child Seat Damaged   : N/A
+
+--------------------------------------------------------------------------------
+DAMAGE INFORMATION
+--------------------------------------------------------------------------------
+Describe Damage      : Heavy front-end damage. Hood crumpled. Radiator
+                       likely damaged. Airbags deployed on driver side.
+                       Windshield cracked from impact.
+Estimate Amount      : NOT PROVIDED
+Where Can Vehicle
+  Be Seen?           : Al's Auto Repair, 541 Sunset Blvd, Los Angeles, CA 90028
+When Can Vehicle
+  Be Seen?           : Mon–Fri 8AM–5PM
+
+Other Insurance
+  on Vehicle         : No
+Other Carrier        : N/A
+Other Policy Number  : N/A
+
+--------------------------------------------------------------------------------
+OTHER VEHICLE / PROPERTY DAMAGED
+--------------------------------------------------------------------------------
+No other vehicles involved.
+
+Guardrail Damage     : Yes — reported to local highway authority
+Property Damage Est. : Unknown
+
+--------------------------------------------------------------------------------
+INJURED PARTIES
+--------------------------------------------------------------------------------
+Injuries Reported    : None — insured reports no injuries sustained
+
+--------------------------------------------------------------------------------
+WITNESSES / PASSENGERS
+--------------------------------------------------------------------------------
+Witnesses            : None reported
+
+--------------------------------------------------------------------------------
+ATTACHMENTS
+--------------------------------------------------------------------------------
+Attachments Included : None
+  - No photos provided at time of filing
+  - Police report not yet available
+  - Insured advised to submit supplemental documents within 10 days
+
+--------------------------------------------------------------------------------
+INITIAL ESTIMATE / REMARKS
+--------------------------------------------------------------------------------
+Initial Estimate     : NOT PROVIDED
+Remarks              : Multiple mandatory fields are absent including time of
+                       loss, loss location, VIN, estimate amount, and police
+                       report number. Claim cannot be auto-processed without
+                       this information. Follow-up with insured required.
+
+================================================================================
+EXPECTED ROUTE: Manual Review
+REASON: Missing mandatory fields — time of loss, location, VIN,
+        estimated damage, police report number.
+================================================================================

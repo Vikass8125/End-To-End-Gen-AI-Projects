@@ -1,0 +1,191 @@
+================================================================================
+         ACORD 2 (2016/10) — AUTOMOBILE LOSS NOTICE
+================================================================================
+
+REPORT DATE: 03/09/2025
+
+--------------------------------------------------------------------------------
+AGENCY INFORMATION
+--------------------------------------------------------------------------------
+Agency Name          : MidWest Insurance Partners
+Agency Code          : MIP-6610
+Subcode              : 002
+Agency Customer ID   : CUST-32187
+Contact Name         : Brian S. Novak
+Contact Phone        : (312) 700-4455 [BUS]
+Contact Email        : b.novak@midwestinsurancepartners.com
+
+--------------------------------------------------------------------------------
+CARRIER INFORMATION
+--------------------------------------------------------------------------------
+Carrier Name         : NationWide Shield
+NAIC Code            : 23760
+Policy Number        : POL-2024-32187
+Line of Business     : Auto - Injury
+Insured Location Code: IL-003
+
+--------------------------------------------------------------------------------
+INSURED INFORMATION
+--------------------------------------------------------------------------------
+Name of Insured      : Maria T. Gonzalez
+Mailing Address      : 2204 Lakeview Avenue, Chicago, IL 60614
+Date of Birth        : 09/22/1986
+Marital Status       : Married
+Primary Phone        : (312) 558-9900 [CELL]
+Secondary Phone      : (312) 440-2211 [HOME]
+Primary Email        : maria.gonzalez86@gmail.com
+Secondary Email      : mgonzalez@lakesidehospital.org
+
+--------------------------------------------------------------------------------
+CONTACT INFORMATION
+--------------------------------------------------------------------------------
+Contact Name         : Carlos A. Gonzalez (Spouse — acting on insured's behalf)
+Contact Address      : 2204 Lakeview Avenue, Chicago, IL 60614
+Contact Phone        : (312) 558-7733 [CELL]
+Contact Email        : carlos.gonzalez84@gmail.com
+When to Contact      : Anytime — insured currently receiving medical treatment
+
+--------------------------------------------------------------------------------
+LOSS INFORMATION
+--------------------------------------------------------------------------------
+Date of Loss         : 03/08/2025
+Time of Loss         : 8:45 AM
+Location Street      : Intersection of 5th Ave and Main St
+City, State, ZIP     : Chicago, IL 60601
+Country              : USA
+Police/Fire Dept
+  Contacted?         : Yes
+Report Number        : CHI-2025-09981
+
+Description of Accident:
+  Insured was travelling westbound on 5th Avenue when a third-party vehicle
+  driven by John B. Peterson ran a red light at the intersection of Main St
+  and struck the insured's vehicle on the passenger side (T-bone collision).
+  Impact was at high speed (estimated 45 mph). Both front airbags and
+  side curtain airbags deployed. The insured sustained whiplash injuries to
+  the neck and shoulder. The front passenger (insured's daughter, age 9)
+  sustained a broken arm and was transported to Northwestern Memorial Hospital
+  by ambulance. The third-party driver was cited for running a red light.
+  Multiple bystanders witnessed the collision. Both vehicles were towed from
+  the scene.
+
+--------------------------------------------------------------------------------
+INSURED VEHICLE
+--------------------------------------------------------------------------------
+Veh #                : 1
+Year                 : 2020
+Make                 : Ford
+Model                : Explorer
+Body Type            : SUV
+V.I.N.               : 1FM5K8D80LGA45678
+Plate Number         : IL-3345T
+State                : IL
+Purpose of Use       : Personal
+Used With Permission : Yes
+
+Owner's Name         : Maria T. Gonzalez (Same as Insured)
+Driver's Name        : Maria T. Gonzalez (Same as Owner)
+Driver's License #   : IL-DL-3347821
+Date of Birth        : 09/22/1986
+Relation to Insured  : Self
+
+Child Seat Installed : Yes
+Child Seat In Use    : Yes — child (age 9) was in rear passenger seat
+Child Seat Damaged   : Yes — child seat sustained structural damage in impact
+
+--------------------------------------------------------------------------------
+DAMAGE INFORMATION
+--------------------------------------------------------------------------------
+Describe Damage      : Extensive passenger-side structural damage. Side
+                       doors caved in. B-pillar bent. All passenger-side
+                       airbags deployed. Vehicle assessed as likely total loss
+                       pending formal inspection. Roof line shows visible warp.
+Estimate Amount      : $22,500
+Where Can Vehicle
+  Be Seen?           : Chicago AutoBody, 881 W Fullerton Ave, Chicago, IL 60614
+When Can Vehicle
+  Be Seen?           : Mon–Sat 7AM–6PM
+
+Other Insurance
+  on Vehicle         : No
+Other Carrier        : N/A
+Other Policy Number  : N/A
+
+--------------------------------------------------------------------------------
+OTHER VEHICLE / PROPERTY DAMAGED
+--------------------------------------------------------------------------------
+Veh # 2
+Year                 : 2018
+Make                 : Chevrolet
+Model                : Malibu
+Body Type            : Sedan
+V.I.N.               : 1G1ZD5ST3JF221034
+Plate Number         : IL-7823P
+State                : IL
+
+Owner's Name         : John B. Peterson
+Owner's Address      : 509 Riverside Dr, Evanston, IL 60201
+Owner's Phone        : (847) 332-6610 [CELL]
+Driver's Name        : John B. Peterson (Same as Owner)
+Driver's License #   : IL-DL-8841092
+Other Veh Insurance  : Yes
+Other Carrier Name   : StateFarm Auto
+Other Policy Number  : SFA-2023-88210
+
+Damage to Other Veh  : Front bumper and hood damage. Radiator damaged.
+                       Passenger airbag deployed.
+Estimate Amount      : $9,400
+
+--------------------------------------------------------------------------------
+INJURED PARTIES
+--------------------------------------------------------------------------------
+Injured Party 1      : Maria T. Gonzalez (Insured — Driver)
+  Age                : 38
+  Injury Description : Whiplash — neck and shoulder. Treated at scene by
+                       paramedics. Follow-up with orthopedic specialist
+                       scheduled 03/11/2025.
+  Vehicle            : Veh 1 (Insured vehicle)
+
+Injured Party 2      : Sofia Gonzalez (Passenger — Insured's daughter)
+  Age                : 9
+  Injury Description : Fractured left forearm (radius). Transported by
+                       ambulance to Northwestern Memorial Hospital. Cast
+                       applied. Follow-up in 6 weeks.
+  Vehicle            : Veh 1 (Insured vehicle)
+
+--------------------------------------------------------------------------------
+WITNESSES / PASSENGERS
+--------------------------------------------------------------------------------
+Witness 1            : Raymond O. Clarke
+Witness Address      : 5th Ave & Main St, Chicago, IL 60601 (bystander)
+Witness Phone        : (312) 774-9020
+
+Witness 2            : Priya N. Sharma
+Witness Address      : 102 Main St, Chicago, IL 60601
+Witness Phone        : (312) 881-4433
+
+--------------------------------------------------------------------------------
+ATTACHMENTS
+--------------------------------------------------------------------------------
+Attachments Included : Yes
+  - Chicago PD Incident Report CHI-2025-09981
+  - Northwestern Memorial Hospital ER report (Sofia Gonzalez)
+  - Paramedic scene report (Maria T. Gonzalez)
+  - 11 photographs of both vehicles and intersection
+  - Child seat damage photos
+  - Traffic camera footage request submitted (pending)
+
+--------------------------------------------------------------------------------
+INITIAL ESTIMATE / REMARKS
+--------------------------------------------------------------------------------
+Initial Estimate     : $22,500
+Remarks              : This is an injury claim involving a minor child.
+                       Immediate referral to specialist handling unit required.
+                       Medical reports and hospital invoices to be submitted
+                       within 30 days. Third-party liability likely applicable.
+
+================================================================================
+EXPECTED ROUTE: Specialist Queue
+REASON: Claim type = Auto - Injury. Two injured parties (driver + minor child).
+        Estimated damage $22,500 < $25,000 but injury rule takes priority.
+================================================================================

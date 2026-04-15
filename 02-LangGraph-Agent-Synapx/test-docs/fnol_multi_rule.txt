@@ -1,0 +1,177 @@
+================================================================================
+         ACORD 2 (2016/10) — AUTOMOBILE LOSS NOTICE
+================================================================================
+
+REPORT DATE: 03/21/2025
+
+--------------------------------------------------------------------------------
+AGENCY INFORMATION
+--------------------------------------------------------------------------------
+Agency Name          : Pacific Coast Insurance Advisors
+Agency Code          : PCIA-9910
+Subcode              : 005
+Agency Customer ID   : CUST-91045
+Contact Name         : NOT PROVIDED
+Contact Phone        : NOT PROVIDED
+Contact Email        : NOT PROVIDED
+
+--------------------------------------------------------------------------------
+CARRIER INFORMATION
+--------------------------------------------------------------------------------
+Carrier Name         : NOT PROVIDED
+NAIC Code            : NOT PROVIDED
+Policy Number        : POL-2024-91045
+Line of Business     : Auto - Injury
+Insured Location Code: CA-007
+
+--------------------------------------------------------------------------------
+INSURED INFORMATION
+--------------------------------------------------------------------------------
+Name of Insured      : Tom K. Richards
+Mailing Address      : 4802 Sunset Ridge, San Francisco, CA 94105
+Date of Birth        : 03/17/1982
+Marital Status       : Single
+Primary Phone        : (415) 667-3300 [CELL]
+Secondary Phone      : NOT PROVIDED
+Primary Email        : tom.k.richards@webmail.com
+Secondary Email      : NOT PROVIDED
+
+--------------------------------------------------------------------------------
+CONTACT INFORMATION
+--------------------------------------------------------------------------------
+Contact Name         : Tom K. Richards (Same as Insured)
+Contact Phone        : (415) 667-3300 [CELL]
+When to Contact      : Mornings before 11AM
+
+--------------------------------------------------------------------------------
+LOSS INFORMATION
+--------------------------------------------------------------------------------
+Date of Loss         : 03/20/2025
+Time of Loss         : 6:00 PM
+Location Street      : Highway 101 Northbound, Near Exit 432B
+City, State, ZIP     : San Francisco, CA 94105
+Country              : USA
+Police/Fire Dept
+  Contacted?         : Yes
+Report Number        : SFO-2025-02233
+
+Description of Accident:
+  Claimant reports that his vehicle was involved in a high-speed collision
+  resulting in a total loss. However, the account provided is inconsistent
+  with the physical evidence documented at the scene by the responding officer.
+  The damage pattern on the vehicle does not match the trajectory described
+  by the claimant. A collision reconstruction expert at the scene noted that
+  the point of impact is not aligned with the claimant's narrative. A
+  bystander's dashcam footage obtained by police appears to contradict the
+  claimant's version of events and suggests the incident may have been
+  deliberately staged to collect insurance proceeds. The claimant insists on
+  a full payout and has been uncooperative with officers requesting a formal
+  statement. The claimant also claims to have sustained a back injury,
+  though no visible trauma was noted by paramedics at the scene.
+  Fraud indicators are present and this claim is flagged as potentially
+  fraudulent by the first responder's report.
+
+--------------------------------------------------------------------------------
+INSURED VEHICLE
+--------------------------------------------------------------------------------
+Veh #                : 1
+Year                 : 2023
+Make                 : Tesla
+Model                : Model 3 (Long Range)
+Body Type            : Sedan
+V.I.N.               : 5YJ3E1EA1NF123789
+Plate Number         : CA-5512X
+State                : CA
+Purpose of Use       : Personal
+Used With Permission : Yes
+
+Owner's Name         : Tom K. Richards (Same as Insured)
+Driver's Name        : NOT PROVIDED
+Driver's License #   : NOT PROVIDED
+Date of Birth        : NOT PROVIDED
+Relation to Insured  : NOT PROVIDED
+
+Child Seat Installed : No
+Child Seat In Use    : N/A
+Child Seat Damaged   : N/A
+
+--------------------------------------------------------------------------------
+DAMAGE INFORMATION
+--------------------------------------------------------------------------------
+Describe Damage      : Vehicle reported as total loss. Significant structural
+                       damage across front and side panels. Airbags deployed.
+                       Damage pattern inconsistent with described accident
+                       trajectory per officer report.
+Estimate Amount      : $52,000
+Where Can Vehicle
+  Be Seen?           : SF Highway Authority Impound Lot, 300 Industrial Blvd,
+                       San Francisco, CA 94124
+When Can Vehicle
+  Be Seen?           : Weekdays 8AM–4PM (Ref: Impound #SF-2025-04412)
+
+Other Insurance
+  on Vehicle         : No
+Other Carrier        : N/A
+Other Policy Number  : N/A
+
+--------------------------------------------------------------------------------
+OTHER VEHICLE / PROPERTY DAMAGED
+--------------------------------------------------------------------------------
+Third Party Vehicle  : Unidentified — fled scene per claimant report
+  (Officer notes: no evidence of second vehicle at scene)
+
+Guardrail Damage     : Yes — estimated $3,200 (billed to state)
+
+--------------------------------------------------------------------------------
+INJURED PARTIES
+--------------------------------------------------------------------------------
+Injured Party 1      : Tom K. Richards (Claimant)
+  Age                : 43
+  Injury Description : Self-reported lower back pain. No visible trauma noted
+                       by paramedics. Claimant declined hospital transport.
+                       No medical report available at time of filing.
+  Vehicle            : Veh 1
+
+--------------------------------------------------------------------------------
+WITNESSES / PASSENGERS
+--------------------------------------------------------------------------------
+Witnesses            : None named by claimant
+  (Officer note: Dashcam footage from unrelated passing vehicle obtained —
+   footage contradicts claimant's account of events)
+
+--------------------------------------------------------------------------------
+ATTACHMENTS
+--------------------------------------------------------------------------------
+Attachments Included : None submitted by claimant
+  - SFPD Incident Report SFO-2025-02233 (attached by agency)
+  - Dashcam footage reference noted in police report (held by SFPD)
+  - Collision reconstruction expert notes (pending formal report)
+
+--------------------------------------------------------------------------------
+INITIAL ESTIMATE / REMARKS
+--------------------------------------------------------------------------------
+Initial Estimate     : $52,000
+Remarks              : This claim presents multiple simultaneous risk flags:
+                       (1) Fraud/staged incident indicators in description and
+                           officer report.
+                       (2) Injury claim with no medical evidence.
+                       (3) Missing mandatory fields: carrier, driver details,
+                           driver's license number.
+                       (4) Damage estimate significantly exceeds fast-track
+                           threshold.
+                       Priority routing should apply. Investigation Flag is
+                       the highest priority rule triggered. All other matching
+                       rules (Specialist Queue, Manual Review) should be noted
+                       in the reasoning output.
+
+================================================================================
+EXPECTED ROUTE: Investigation Flag (HIGHEST PRIORITY)
+REASON: Description contains keywords — 'inconsistent', 'staged', 'fraudulent'.
+ALSO MATCHES:
+  - Specialist Queue  (claim type = Auto - Injury, self-reported back injury)
+  - Manual Review     (missing fields: carrier, NAIC code, driver name,
+                       driver DOB, driver license, contact at agency)
+  - NOT Fast-track    (damage $52,000 > $25,000)
+Multi-rule test: Agent must route to Investigation Flag only, but
+reasoning must call out all other matched rules.
+================================================================================
